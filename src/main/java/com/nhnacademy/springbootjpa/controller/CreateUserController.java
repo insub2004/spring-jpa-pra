@@ -19,7 +19,8 @@ public class CreateUserController {
     @ResponseStatus(HttpStatus.CREATED)
     @PostMapping("/users")
     public User create(@Valid @RequestBody CreateUserRequest request) {
-        return userService.create(request.id(), request.password());
+        // 클린 아키텍쳐
+        return userService.create(request.id(), request.password(), request.age());
     }
 
 }

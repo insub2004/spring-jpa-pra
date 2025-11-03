@@ -19,4 +19,8 @@ public class User {
     @NotNull
     @Setter
     private String password;
+
+    @Setter
+    private int age;
+
 }
