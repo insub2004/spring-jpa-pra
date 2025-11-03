@@ -23,3 +23,25 @@ Content-Type: application/json
 {
   "password": "hahaha"
 }
+
+### Create User (age 추가)
+POST localhost:8080/users
+Content-Type: application/json
+
+{
+  "id": "test",
+  "password": "aca",
+  "age": 123
+}
+
+###
+GET localhost:8080/users/test
+
+###
+PUT localhost:8080/users/test
+Content-Type: application/json
+
+{
+  "password" : "33fsaf",
+  "age": 99
+}
