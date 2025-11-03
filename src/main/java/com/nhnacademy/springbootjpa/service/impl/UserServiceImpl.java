@@ -18,7 +18,7 @@ public class UserServiceImpl implements UserService {
     //전피 + 아이솔레이션
     @Override
     public User getById(String id) {
-        return userRepository.findById(id)
+        return userRepository.findById(id)  // 여기에 @Transactional이 숨어있다!
                 .orElseThrow(() -> new ResourceNotFoundException("User(id = " + id + ") not found."));
     }
 
