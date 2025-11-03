@@ -1,15 +1,18 @@
 package com.nhnacademy.springbootjpa.entity;
 
+import lombok.AllArgsConstructor;
+import lombok.EqualsAndHashCode;
+import lombok.NoArgsConstructor;
+
+import java.io.Serializable;
+
 // TODO #2: `OrderItem` Entity 클래스의 복합키 클래스인 `OrderItemPk` 클래스를 작성하세요.
-public class OrderItemPk {
-    public OrderItemPk(long orderId, int lineNumber) {
-    }
+@NoArgsConstructor
+@AllArgsConstructor
+@EqualsAndHashCode
+public class OrderItemPk implements Serializable {
 
-    public long getOrderId() {
-        return 0;
-    }
+    private Long orderId;
+    private int lineNumber;
 
-    public int getLineNumber() {
-        return 0;
-    }
 }
