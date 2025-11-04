@@ -18,7 +18,6 @@ public class Locker {
     @NotNull
     private String name;
 
-    @Setter
-    @OneToOne
-    private Member member;
+    @OneToOne(mappedBy = "locker") // 소유쪽 fk 책임지는 필드 이름 복붙
+    private Member member;  // 탐색만 원할 때
 }

@@ -19,7 +19,8 @@ public class Member {
     @NotNull
     private String name;
 
+//    private long lokcerId;
     @Setter
-    @OneToOne(mappedBy = "member")
+    @OneToOne
     private Locker locker;
 }
