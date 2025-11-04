@@ -19,5 +19,5 @@ public class Locker {
     private String name;
 
     @OneToOne(mappedBy = "locker") // 소유쪽 fk 책임지는 필드 이름 복붙
-    private Member member;  // 탐색만 원할 때
+    private Member member;  // 반대 방향으로도 탐색을 원할 때
 }
